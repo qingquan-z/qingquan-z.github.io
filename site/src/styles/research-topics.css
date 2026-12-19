@@ -23,9 +23,9 @@
 }
 
 [data-research-topic="multi-agent-systems"] {
-  --topic-background: #e7f4f3;
-  --topic-border: #97c5c1;
-  --topic-text: #235956;
+  --topic-background: #fff5ce;
+  --topic-border: #d8bc62;
+  --topic-text: #6e5110;
 }
 
 .dark [data-research-topic="fair"] {
@@ -53,9 +53,9 @@
 }
 
 .dark [data-research-topic="multi-agent-systems"] {
-  --topic-background: #1c3131;
-  --topic-border: #4d827d;
-  --topic-text: #bde7e3;
+  --topic-background: #352d15;
+  --topic-border: #887337;
+  --topic-text: #f3df97;
 }
 
 .research-topic-card,
