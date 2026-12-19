@@ -90,6 +90,19 @@ const PaperHeading = filterByTopic ? "h2" : "h3";
                 </a>
               )}
 
+              {paper.pdfUrl && (
+                <a
+                  href={paper.pdfUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="publication-control action-link glass-control min-h-10 px-2 text-xs font-semibold leading-none sm:px-2.5"
+                >
+                  <span class="i-mdi:file-pdf-box !text-sm" aria-hidden="true"></span>
+                  <span>PDF</span>
+                  <span class="sr-only"> for {paper.title}, opens in a new tab</span>
+                </a>
+              )}
+
               {paper.codeUrl && (
                 <a
                   href={paper.codeUrl}

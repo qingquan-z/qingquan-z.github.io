@@ -1,7 +1,101 @@
-% Publication data transcribed from the supplied CV.
+% Publication data from the supplied CV and author-provided conference records.
 % Dates within a year use journal issue dates when available.
 % The FairCoEv record lists only 2026; its DOI was registered in July 2026.
 % The Frontiers of Computer Science article is dated by its first online publication (2025).
+
+@inproceedings{zhang2027fair,
+  title = {Fair Ensemble Learning for Imbalanced Data Streams},
+  author = {Qingquan Zhang and Wenxing Lan and Jialin Liu and Bo Yuan and Xin Yao},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year = {2027},
+  date = {2027-04},
+  url = {https://openreview.net/forum?id=nt48oMQTIp},
+  pdf = {https://openreview.net/pdf?id=nt48oMQTIp},
+  public = {yes},
+  featured = {yes},
+  keywords = {fair},
+  abstract = {
+    Learning from data streams requires online updates and stable predictive performance. However, class
+    imbalance, sensitive-group imbalance, and instance-level difficulty imbalance are widespread in real-world
+    data streams, where they reshape online training signals and may induce or amplify unfair predictions.
+    Their distinct fairness effects and the limitations of existing fairness-aware methods under multi-source
+    imbalance remain insufficiently understood. We analyze 204 controlled stationary synthetic streams using
+    a unified profile-based prequential protocol to assess average disparity over time. The results reveal
+    distinct effects of the three imbalance sources on online fairness and highlight the challenges of
+    maintaining fairness under their combined influence. Existing fairness interventions exhibit
+    source-dependent limitations and can incur substantial accuracy costs. Our empirical analysis in the
+    streaming setting reveals accuracy–fairness trade-offs whose strength depends on the data distribution,
+    imbalance type, and fairness criterion. Guided by our findings, we propose instance reWeighting for fair
+    Ensemble Learning under imbaLanced data streams (WELL). WELL jointly reweights the incoming instance
+    according to label–sensitive cells and moderates within-cell difficulty to account for both data imbalance
+    and local reliability, with theoretical conditions for fairness improvement and bounds on accuracy loss.
+    Across five real-world streams and 19 synthetic settings, WELL outperforms state-of-the-art fairness-aware
+    streaming methods in the overall accuracy–fairness trade-off. Validation supports this advantage across
+    different ways of jointly evaluating overall performance and in drift scenarios. Measured inference latency
+    remains competitive with baselines, with additional overhead concentrated in model updates.
+  },
+}
+
+@inproceedings{zhang2027retaining,
+  title = {Retaining Truth while Correcting Errors: Pareto-Frontier Communication Topologies for {LLM}-Based Multi-Agent Systems},
+  author = {Qingquan Zhang and Biao Liu and Zheng Tan and Wenxing Lan and Zhongxiang Dai and Bo Yuan},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year = {2027},
+  date = {2027-02},
+  url = {https://arxiv.org/abs/2612.16188},
+  pdf = {https://arxiv.org/pdf/2612.16188},
+  public = {yes},
+  featured = {yes},
+  keywords = {multi-agent-systems, multi-objective},
+  abstract = {
+    Large language model-based multi-agent systems (LLM-MAS) improve reasoning through structured exchanges
+    of answers, critiques, and revisions, with communication topologies determining how information flows
+    among agents. Final-answer accuracy remains the ultimate task objective, but it is a coarse signal for
+    topology discovery: topologies with similar accuracy can differ in their tendencies to preserve correct
+    upstream group decisions and recover from erroneous ones during inter-agent communication, revealing
+    complementary strengths that accuracy alone obscures. To quantify these behaviors along LLM-MAS
+    communication trajectories, we introduce two fine-grained process metrics: Truth Retention (TR) and
+    Error Correction (EC). Bi-objective optimization over TR and EC yields an empirical Pareto-frontier
+    set of communication DAGs with distinct retention–correction profiles. We theoretically show that
+    selecting from a complementary DAG set can yield higher final accuracy than any individual topology.
+    We then introduce four paradigms for using these complementary topologies under increasing observation
+    and computation budgets. Experiments on 12 datasets demonstrate state-of-the-art performance, with our
+    best strategy improving overall accuracy by up to 36.4\% relative to existing state-of-the-art baselines.
+    These findings demonstrate the utility of TR and EC as fine-grained process signals for identifying
+    complementary communication topologies, whose diversity can be exploited to improve final-answer accuracy.
+  },
+}
+
+@inproceedings{lan2027rapid,
+  title = {{RAPID}: Route-Conditioned Diffusion for Controllable Motion Generation},
+  author = {Wenxing Lan and Qingquan Zhang and Jialin Liu and Bo Yuan and Huanhuan Chen and Xin Yao},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year = {2027},
+  date = {2027-02},
+  url = {https://arxiv.org/abs/2612.12293},
+  pdf = {https://arxiv.org/pdf/2612.12293},
+  public = {yes},
+  keywords = {multi-agent-systems},
+  abstract = {
+    Simulation-based testing of autonomous driving systems requires realistic, topology-aware, and controllable
+    multi-vehicle motion generation. However, existing diffusion-based generators typically operate in Cartesian
+    or control spaces, leaving road topology implicit and often producing map-infeasible trajectories. Furthermore,
+    existing control mechanisms either require costly inference-time optimization and carefully designed guidance
+    objectives or are restricted to semantic behaviors predefined during training. We propose RAPID, a
+    route-conditioned diffusion framework for topology-consistent multi-vehicle motion generation with flexible
+    route-level control. RAPID represents future trajectories in a route-relative Frenét frame and projects them
+    into a compact latent space, explicitly aligning the diffusion state space with road geometry and lane
+    topology. A route-informed Gaussian prior constructed from lightweight motion prototypes initializes the
+    finite-step reverse process in route- and motion-consistent regions. RAPID then jointly denoises the future
+    motions of all vehicles while conditioning on scene context, motion histories, and vehicle-specific reference
+    routes, enabling scene-adaptive lane-sequence control without inference-time optimization or restriction to
+    predefined semantic modes. Experiments on Argoverse 2 and WOMD demonstrate that RAPID consistently improves
+    kinematic realism and topology compliance over all evaluated baselines while retaining competitive displacement
+    accuracy, reducing off-road rate by 88\% in-domain and 94\% cross-dataset and achieving 99\% road compliance.
+    It attains a 0.998 control success rate at 1.4s generation latency. Furthermore, its application to closed-loop
+    simulation and predictor-targeted hard-case generation highlights its potential for ADS testing.
+  },
+}
 
 @article{zhang2026fairer19,
   title = {Fairer Ensembles via Co-Evolution},
@@ -13,7 +107,7 @@
   url = {https://ieeexplore.ieee.org/document/11606513/},
   abstracturl = {https://ieeexplore.ieee.org/abstract/document/11606513},
   public = {yes},
-  featured = {3},
+  featured = {yes},
   keywords = {fair},
   abstract = {
     Fairness is a crucial consideration in machine learning, yet class imbalance poses significant challenges to
@@ -111,7 +205,7 @@
   url = {https://journal.hep.com.cn/fcs/EN/10.1007/s11704-025-50136-2},
   abstracturl = {https://arxiv.org/abs/2508.16065},
   public = {yes},
-  featured = {5},
+  featured = {yes},
   keywords = {game, fair},
   abstract = {
     Large language models (LLMs) have demonstrated tremendous potential in game playing, while little attention
@@ -141,7 +235,7 @@
   url = {https://ieeexplore.ieee.org/document/10742384/},
   abstracturl = {https://arxiv.org/abs/2509.24341},
   public = {yes},
-  featured = {6},
+  featured = {yes},
   keywords = {game, multi-objective},
   abstract = {
     In recent years, the generation of diverse game levels has gained increasing interest, contributing to a
@@ -197,7 +291,7 @@
   url = {https://ieeexplore.ieee.org/document/10602526/},
   abstracturl = {https://arxiv.org/abs/2409.18499},
   public = {yes},
-  featured = {2},
+  featured = {yes},
   keywords = {fair, multi-objective},
   abstract = {
     Multiobjective evolutionary learning (MOEL) has demonstrated its advantages of training fairer machine
@@ -289,7 +383,7 @@
   url = {https://ieeexplore.ieee.org/document/10494011/},
   abstracturl = {https://ieeexplore.ieee.org/document/10494011/},
   public = {yes},
-  featured = {4},
+  featured = {yes},
   keywords = {fair, multi-objective},
   abstract = {
     Given the growing concerns about bias in machine learning, dozens of metrics have been proposed to measure
@@ -320,7 +414,7 @@
   url = {https://doi.org/10.1016/j.swevo.2023.101405},
   abstracturl = {https://www.sciencedirect.com/science/article/abs/pii/S2210650223001785},
   public = {yes},
-  featured = {8},
+  featured = {yes},
   keywords = {multi-objective},
   abstract = {
     During the past two decades, numerous many-objective optimization evolutionary algorithms (MaOEAs) have been
@@ -387,7 +481,7 @@
   url = {https://ieeexplore.ieee.org/document/9902997/},
   abstracturl = {https://arxiv.org/abs/2210.16754},
   public = {yes},
-  featured = {1},
+  featured = {yes},
   keywords = {fair, multi-objective},
   abstract = {
     In the literature of mitigating unfairness in machine learning (ML), many fairness measures are designed to
@@ -477,7 +571,7 @@
   url = {https://link.springer.com/chapter/10.1007/978-3-030-86380-7_10},
   abstracturl = {https://link.springer.com/chapter/10.1007/978-3-030-86380-7_10#Abs1},
   public = {yes},
-  featured = {7},
+  featured = {yes},
   keywords = {multi-objective, fair},
   abstract = {
     Dilemma between model accuracy and fairness in machine learning models has been shown theoretically and

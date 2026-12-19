@@ -22,7 +22,7 @@ export const researchTopics = [
   },
 ] as const;
 
-export const publicationTopics = [...researchTopics.map(({ tag }) => tag), "optimization"];
+export const publicationTopics = [...researchTopics.map(({ tag }) => tag), "multi-agent-systems", "optimization"];
 
 export function getPublicationTopics(keywords: string[]): string[] {
   return keywords.filter((keyword) => publicationTopics.includes(keyword));

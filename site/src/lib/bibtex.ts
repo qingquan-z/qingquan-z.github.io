@@ -16,6 +16,7 @@ export interface BibEntry {
 	date?: string;
 	venue?: string;
 	url?: string;
+	pdfUrl?: string;
 	doi?: string;
 	volume?: string;
 	number?: string;
@@ -270,6 +271,7 @@ export function parseBibtex(raw: string): BibEntry[] {
 			date: text('date'),
 			venue: text('journal') ?? text('booktitle'),
 			url: text('url'),
+			pdfUrl: text('pdf'),
 			doi: text('doi'),
 			volume: text('volume'),
 			number: text('number'),
