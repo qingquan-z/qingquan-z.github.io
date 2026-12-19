@@ -14,6 +14,13 @@ export const researchTopics = [
     source: "https://gdcvault.com/play/1013371/Disrupting",
   },
   {
+    tag: "multi-agent-systems",
+    title: "Multi-Agent Systems",
+    quote: "Alone we can do so little; together we can do so much.",
+    author: "Helen Keller",
+    source: "https://afb.org/about-afb/history/helen-keller/quotes/helen-keller-quotes-progress",
+  },
+  {
     tag: "multi-objective",
     title: "Multi-objective Optimization/Learning",
     quote: "Some among the Great Goods cannot live together.",
@@ -22,7 +29,7 @@ export const researchTopics = [
   },
 ] as const;
 
-export const publicationTopics = [...researchTopics.map(({ tag }) => tag), "multi-agent-systems", "optimization"];
+export const publicationTopics = [...researchTopics.map(({ tag }) => tag), "optimization"];
 
 export function getPublicationTopics(keywords: string[]): string[] {
   return keywords.filter((keyword) => publicationTopics.includes(keyword));
