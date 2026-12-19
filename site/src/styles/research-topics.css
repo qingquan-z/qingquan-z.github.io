@@ -17,9 +17,9 @@
 }
 
 [data-research-topic="optimization"] {
-  --topic-background: #faf2e5;
-  --topic-border: #d5bd96;
-  --topic-text: #61451f;
+  --topic-background: #fcece8;
+  --topic-border: #dfaa9b;
+  --topic-text: #803e32;
 }
 
 [data-research-topic="multi-agent-systems"] {
@@ -47,9 +47,9 @@
 }
 
 .dark [data-research-topic="optimization"] {
-  --topic-background: #332b20;
-  --topic-border: #7a6546;
-  --topic-text: #f0dfc1;
+  --topic-background: #382421;
+  --topic-border: #995f54;
+  --topic-text: #ffcec2;
 }
 
 .dark [data-research-topic="multi-agent-systems"] {
